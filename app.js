@@ -12,7 +12,7 @@ const ctr=n=>{const b=new Uint8Array(12);new DataView(b.buffer).setUint32(8,n);r
 let L,A,K,favs=[],items=[],ws,run=0,state='',fails=0,editing=false,pending=[],hiddenAt=0;
 let link=location.hash.slice(1)||localStorage.lien||'';if(/^[\w-]{43}$/.test(link))localStorage.lien=link;else link='';
 
-const term=new Terminal({fontSize:12,scrollback:5000,cursorBlink:true,theme:{background:'#0b0f17'}}),fit=new FitAddon.FitAddon();term.loadAddon(fit);term.open($('t'));
+const term=new Terminal({fontSize:12,scrollback:5000,cursorBlink:true,theme:{background:'#0b0f17',brightBlack:'#94a3b8',black:'#475569'}}),fit=new FitAddon.FitAddon();term.loadAddon(fit);term.open($('t'));
 const status=(s,m)=>{state=s;$('dot').className=s;$('st').textContent=m};
 const tx=o=>{if(ws&&ws.ready){ws.tx(o);return true}return false};
 const resize=()=>{if(K){fit.fit();tx({t:'size',cols:term.cols,rows:term.rows})}};new ResizeObserver(resize).observe($('t'));
