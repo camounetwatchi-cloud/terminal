@@ -1,0 +1,17 @@
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#0b0f17;color:#e5e7eb;font:16px system-ui,sans-serif;overflow:hidden;overscroll-behavior:none}
+#app{position:fixed;left:0;right:0;top:0;height:100%;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+.kb #app{padding-bottom:0}
+#top{display:flex;align-items:center;gap:8px;padding:6px 10px}#top button{min-height:38px;padding:0 12px;font-size:14px}
+#dot{flex:none;width:10px;height:10px;border-radius:50%;background:#f59e0b}#dot.on{background:#22c55e}#dot.off{background:#ef4444}#st{flex:1;color:#9ca3af;font-size:14px}
+#q{max-height:35%;overflow-y:auto;flex:none}#q div{display:flex;align-items:center;gap:8px;margin:0 10px 6px;padding-left:12px;border-radius:10px;background:#3b2f0b}
+#q span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font:14px ui-monospace,monospace}#q button{background:none;padding:0 14px}
+#t{flex:1;min-height:0;padding:0 6px;touch-action:none}
+.row{flex:none;display:flex;gap:8px;padding:4px 10px;overflow-x:auto;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+button{flex:none;min-height:44px;padding:0 15px;border:0;border-radius:10px;background:#1f2937;color:#e5e7eb;font:inherit;user-select:none;-webkit-user-select:none}
+button:active{background:#374151}#favs button{background:#1e3a5f}#favs.edit button{background:#7f1d1d}#send,#go{background:#15803d!important;font-weight:600}
+input{min-width:0;height:48px;border:1px solid #374151;border-radius:10px;background:#111827;color:#fff;padding:0 14px;font:16px ui-monospace,monospace}
+#f{display:flex;gap:8px;padding:4px 10px 8px}#f input{flex:1}#f button{min-height:48px;padding:0 12px}
+#lock{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;gap:14px;padding:22vh 24px 0;background:#0b0f17}#lock h1{font-size:24px;margin:0 0 8px}
+#lock input,#lock button{width:100%;max-width:340px;text-align:center}#lock button{min-height:50px}#lock p{margin:0;min-height:3em;max-width:340px;text-align:center;color:#fca5a5}
+.open #lock{display:none}body:not(.open) #app{visibility:hidden}

@@ -1,0 +1,12 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Terminal PC</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Terminal PC">
+<meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#0b0f17">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; connect-src wss://broker.hivemq.com:8884 wss://broker.emqx.io:8084; form-action 'none'; base-uri 'none'">
+<link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png"><link rel="stylesheet" href="xterm.css"><link rel="stylesheet" href="style.css"></head><body>
+<div id="app"><div id="top"><i id="dot"></i><span id="st">Connexion…</span><button id="edit">Modifier</button><button id="new">Nouveau</button></div>
+<div id="q"></div><div id="t"></div><div id="favs" class="row"></div><div id="keys" class="row"></div>
+<form id="f"><input id="c" placeholder="Ta commande…" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="send"><button id="save" type="button" aria-label="Garder en bouton">★</button><button id="send">Envoyer</button></form></div>
+<form id="lock"><h1>Terminal PC</h1><input id="p" type="password" placeholder="Mot de passe" aria-label="Mot de passe" autocomplete="off" enterkeyhint="go"><button id="go">Ouvrir</button><p id="e" role="alert"></p></form>
+<script src="xterm.js"></script><script src="addon-fit.js"></script><script src="mqtt.js"></script><script src="app.js"></script></body></html>
